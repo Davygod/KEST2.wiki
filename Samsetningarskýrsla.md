@@ -1,6 +1,16 @@
 # Samsetningarskýrsla
-## Lýsing á samsetningu 500 orð
-Fyrsta skrefið var að taka hliðarskrúfurnar af hliðahólfi tölvukassans til að opna hann.
+## Lýsing á samsetningu (500 orð)
+Það fyrsta sem við gerðum var að taka hliðarskrúfurnar af hliðahólfi tölvukassans til að opna hann. Í hvert skipti sem við tókum skrúfur í hverju skrefi þurftum við að geyma þær allar eftir röðum og gerðum til hliðsjónar. Næsta skrefið, áður en við litum í kassann, var að setja á okkur armböndin en við þurftum ekki að tengja þau við jörð. Þar á eftir tókum við allar snúrurnar úr samband en ég tók líka óvart USB-tenginguna sem átti að gera síðar en sem betur fer tók ég mynd af tengingunum áður en við byrjuðum. Þyngstu hlutirnir sem við þurftum að taka, eftir að við tókum snúrurnar út, voru aflgjafinn og móðurborðið. Harði diskurinn var eini parturinn sem mátti vera eftir þar sem hann var skrúfaður fastur í botninn á kassanum.
+Þriðja skrefið var svo að taka móðurborðið í sundur:
+1. Við þurftum að losa RAM-festingarnar og fjarlægja þær úr raufunum.
+2. Við þurftum síðan að losa örgjörfakælinguna til að komast að örgjörfanum.
+3. Við tókum svo örgjörfan úr móðurborðinu og hreinsuðum allt kælikremið af honum og kælingunni.
+4. Við settum svo örgjörfan aftur í móðurborðið og settum nýtt kælikrem ofan á hann.
+5. Festum svo örgjörfakælinguna aftur ofan á örgjörfann og settum RAM-in á sinn stað.
+6. Eftir það festum við aflgjafann aftur í kassann áður en við settum móðurborðið aftur í kassann.
+7. Svo skrúfuðum við móðurborðið aftur fast í kassann.
+8. Allar snúrur og tengingar urðu svo vandlega og varlega tengdar aftur
+Að lokum settum við hliðarhólfið aftur á og skrúfuðum fyrir.
 ### Listi yfir vélbúnað
 * Pallur:
   * ATX Form Factor
